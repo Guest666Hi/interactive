@@ -4,7 +4,7 @@
     {
       "id": "rescandellos-2-1",
       "name": "RescandellOS 2.1",
-      "script": "https://raw.githubusercontent.com/Guest666Hi/interactive/main/interfaces/rescandellos-2.1.js",
+      "script": "https://raw.githubusercontent.com/Guest666Hi/interactive/main/holy.js",
       "description": "Демонстрационный интерфейс RescandellOS 2.1"
     }
   ]
