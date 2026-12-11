@@ -3,9 +3,11 @@
   "versions": [
     {
       "id": "holy",
-      "name": "Версия пока недоступна.",
+      "name": "RescandellOS 4.0 (Потерянная версия)",
       "script": "https://raw.githubusercontent.com/Guest666Hi/interactive/main/holy.js",
-      "description": "Интерактивный интерфейс RescandellOS"
+      "description": "Данный пример не полностью копия RescandellOS.exe
+      ,пример содержит лишь 10% процентов от всей версии и сделан чтобы 
+      показать как примерно выглядит полная версия"
     }
   ]
 }
